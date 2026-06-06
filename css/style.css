@@ -1,0 +1,97 @@
+/* Bistro Earthy Color Palette (Max 3 Colors) */
+:root {
+    --bistro-dark: #2C3E2E;      /* Forest/Olive Green */
+    --bistro-accent: #D4A373;    /* Warm Earthy Gold */
+    --bistro-cream: #FAEDCD;     /* Soft Cream */
+    --text-dark: #1A1A1A;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: var(--text-dark);
+}
+
+/* Top Bar & Navbar */
+.header-top {
+    background-color: var(--bistro-dark);
+    color: var(--bistro-cream);
+    font-size: 0.85rem;
+}
+.header-top a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.header-top a:hover {
+    color: var(--bistro-accent);
+}
+.navbar {
+    background-color: #ffffff;
+    border-bottom: 2px solid var(--bistro-cream);
+}
+.navbar-nav .nav-link {
+    color: var(--bistro-dark) !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    padding: 10px 15px !important;
+}
+.navbar-nav .nav-link:hover {
+    color: var(--bistro-accent) !important;
+    background-color: var(--bistro-cream);
+}
+
+/* Custom Buttons */
+.btn-bistro {
+    background-color: var(--bistro-dark);
+    color: #ffffff;
+    border: 1px solid var(--bistro-dark);
+    border-radius: 4px;
+    font-weight: 500;
+}
+.btn-bistro:hover {
+    background-color: var(--bistro-accent);
+    border-color: var(--bistro-accent);
+    color: var(--bistro-dark);
+}
+.btn-outline-bistro {
+    border: 2px solid var(--bistro-dark);
+    color: var(--bistro-dark);
+    border-radius: 4px;
+    font-weight: 600;
+}
+.btn-outline-bistro:hover {
+    background-color: var(--bistro-dark);
+    color: #ffffff;
+}
+
+/* UI Elements */
+.card {
+    border: 1px solid var(--bistro-cream);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+.zoom-container {
+    overflow: hidden;
+    border-radius: 8px;
+}
+.zoom-container img {
+    transition: transform 0.4s ease;
+}
+.zoom-container:hover img {
+    transform: scale(1.08);
+}
+
+/* Footers */
+.big-footer {
+    background-color: var(--bistro-dark);
+    color: var(--bistro-cream);
+}
+.big-footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.big-footer a:hover {
+    color: var(--bistro-accent);
+}

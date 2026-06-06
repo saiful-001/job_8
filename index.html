@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earthy Bistro | Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Top Section -->
+    <div class="header-top py-2">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <div>
+                <span class="me-3">📧 hello@earthybistro.com</span>
+                <span>📞 +1 (555) 987-6543</span>
+            </div>
+            <div>
+                <span id="liveClock" class="me-3 opacity-75"></span>
+                <a href="reservation.html" class="me-3 text-decoration-underline">Table Booking</a>
+                <a href="login.html" class="me-2">Login</a> | <a href="signup.html" class="ms-2">Register</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Section -->
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase d-flex align-items-center" href="index.html" style="color: var(--bistro-dark);">
+                🌿 BISTRO EARTHY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bistroNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="bistroNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="detail.html">Featured Dish</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Reservation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+                    <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner Sliding Carousel Section -->
+    <div id="bistroHero" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1200&q=80') center/cover; height: 500px;">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center text-center">
+                    <h1 class="display-4 fw-bold text-white">Organic & Mindful Dining</h1>
+                    <p class="lead text-light">Every single dish is curated using 100% locally harvested ingredients.</p>
+                    <a href="reservation.html" class="btn btn-bistro btn-lg px-4 py-2 mt-2">Book a Table</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80') center/cover; height: 500px;">
+                <div class="carousel-caption d-flex flex-column h-100 justify-content-center align-items-center text-center">
+                    <h1 class="display-4 fw-bold text-white">A Warm Aesthetic Ambient</h1>
+                    <p class="lead text-light">Enjoy minimalist spaces designed for your ultimate culinary peace.</p>
+                    <a href="menu.html" class="btn btn-bistro btn-lg px-4 py-2 mt-2">Explore Seasonal Menu</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#bistroHero" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bistroHero" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Special Dishes Section -->
+    <section class="py-5">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5 text-uppercase" style="color: var(--bistro-dark);">Seasonal Specials</h3>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" class="card-img-top" height="220" alt="Salad">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="fw-bold">Bistro Salmon Salad</h5>
+                            <p class="text-muted small">Fresh Atlantic salmon paired with organic greens, avocado slices, and lime zest oil.</p>
+                            <h6 class="fw-bold text-success mt-auto mb-3">$24.00</h6>
+                            <a href="detail.html" class="btn btn-outline-bistro btn-sm w-100">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1560684352-8497838a2229?auto=format&fit=crop&w=500&q=80" class="card-img-top" height="220" alt="Soup">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="fw-bold">Roasted Tomato Puree</h5>
+                            <p class="text-muted small">Creamy slow-simmered vine tomatoes served with fresh basil and artisan sourdough.</p>
+                            <h6 class="fw-bold text-success mt-auto mb-3">$14.50</h6>
+                            <a href="detail.html" class="btn btn-outline-bistro btn-sm w-100">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=500&q=80" class="card-img-top" height="220" alt="Chicken">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="fw-bold">Honey Mustard Chicken</h5>
+                            <p class="text-muted small">Tender wood-fired chicken breast glazed in organic raw honey and wild grains mustard.</p>
+                            <h6 class="fw-bold text-success mt-auto mb-3">$21.00</h6>
+                            <a href="detail.html" class="btn btn-outline-bistro btn-sm w-100">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef's Recommendation Section -->
+    <section class="py-5" style="background-color: var(--bistro-cream);">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <div class="zoom-container bg-white p-2">
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded" alt="Chef Choice">
+                    </div>
+                </div>
+                <div class="col-md-6 text-dark">
+                    <span class="badge bg-success mb-2 text-uppercase">Highly Recommended</span>
+                    <h2 class="fw-bold text-uppercase">Mediterranean Buddha Bowl</h2>
+                    <p class="my-3 opacity-75">A nutrient-dense layout of boiled quinoa, roasted chickpeas, shredded organic beets, and our secret cold-pressed sesame tahini dressing.</p>
+                    <h4 class="fw-bold mb-4">$18.00</h4>
+                    <a href="detail.html" class="btn btn-bistro px-4 py-2">View Plate Breakdown</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section class="py-5">
+        <div class="container">
+            <h3 class="text-center fw-bold mb-5 text-uppercase">Guest Reviews</h3>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card p-4 h-100 border-start border-4 border-success">
+                        <p class="text-muted fst-italic">"The Earthy Bistro offers a wonderful experience for those who appreciate clean, healthy food. The salmon salad tasted exceptionally fresh."</p>
+                        <h6 class="fw-bold mt-2 mb-0">— Dr. Clara Oswald</h6>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card p-4 h-100 border-start border-4 border-success">
+                        <p class="text-muted fst-italic">"Minimalist space, great acoustic backdrop, and flawless staff hospitality. Their reservation system was seamless."</p>
+                        <h6 class="fw-bold mt-2 mb-0">— Julian Alvarez</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="py-5 text-white" style="background-color: var(--bistro-dark);">
+        <div class="container text-center" style="max-width: 550px;">
+            <h5 class="fw-bold text-uppercase mb-2">Bistro Journal</h5>
+            <p class="small opacity-75 mb-4">Receive monthly recipe breakdowns and priority booking slots directly.</p>
+            <form class="d-flex">
+                <input type="email" class="form-control rounded-start border-0 px-3" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-bistro text-uppercase rounded-end px-4" style="background-color: var(--bistro-accent); color: var(--bistro-dark);">Join</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Big Footer Section -->
+    <footer class="big-footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-uppercase mb-3" style="color: var(--bistro-accent);">Bistro Earthy</h5>
+                    <p class="small opacity-75">Promoting deliberate, clean eating blueprints inside modern city infrastructures since 2018.</p>
+                </div>
+                <div class="col-md-3 offset-md-1">
+                    <h6 class="fw-bold text-uppercase mb-3">Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="index.html">Home Floor</a></li>
+                        <li class="mb-2"><a href="menu.html">The Menu</a></li>
+                        <li class="mb-2"><a href="reservation.html">Table Allotments</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-uppercase mb-3">Service Hours</h6>
+                    <p class="small mb-1 opacity-75">Everyday: 09:00 AM - 09:30 PM</p>
+                    <p class="small opacity-50">Kitchen closes 30 minutes prior to lockdown.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copyright Footer -->
+    <div class="text-center py-3 text-white-50 small" style="background-color: #1E2B20; border-top: 1px solid rgba(255,255,255,0.1);">
+        <div class="container">
+            &copy; 2026 Bistro Earthy Inc. Clean Standards Maintained.
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

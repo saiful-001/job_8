@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earthy Bistro | Allotments</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="index.html">🌿 BISTRO EARTHY</a>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="py-3" style="background-color: var(--bistro-cream);">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0 small">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-dark">Home</a></li>
+                    <li class="breadcrumb-item active text-dark fw-bold">Allotment Logs</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Form Section -->
+    <div class="container py-5" style="max-width: 650px;">
+        <div class="card p-4 p-md-5">
+            <h4 class="fw-bold text-uppercase text-center mb-1">Table Provisioning</h4>
+            <p class="text-muted text-center small mb-4">Please submit structural target coordinates to freeze table blockages.</p>
+            
+            <form id="reservationForm">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label class="form-label small">Identify Name</label>
+                        <input type="text" id="resName" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Communication Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Phone String</label>
+                        <input type="tel" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Headcount Cap</label>
+                        <input type="number" id="resGuests" class="form-control" min="1" max="12" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Date Window</label>
+                        <input type="date" id="resDate" class="form-control" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small">Temporal Target</label>
+                        <input type="time" id="resTime" class="form-control" required>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label small">Operational Directives (Special Requests)</label>
+                        <textarea class="form-control" rows="2"></textarea>
+                    </div>
+                    <div class="col-12 mt-4">
+                        <button type="submit" class="btn btn-bistro w-100 py-2 text-uppercase">Freeze Table Logs</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Automated Confirmation Popup Modal Box -->
+    <div class="modal fade" id="confirmationModal" data-bs-backdrop="static" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-3 border-0">
+                <div class="modal-header text-white" style="background-color: var(--bistro-dark);">
+                    <h6 class="modal-title text-uppercase fw-bold m-0">Log Allocation Success</h6>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center py-4">
+                    <span class="fs-2 text-success d-block mb-2">●</span>
+                    <h5 class="fw-bold text-uppercase">Allocation Secure</h5>
+                    <div class="text-start bg-light rounded p-3 small mt-3 border">
+                        <p class="mb-1"><strong>Client Record:</strong> <span id="summaryName"></span></p>
+                        <p class="mb-1"><strong>Volume Metric:</strong> <span id="summaryGuests"></span> Seats Reserved</p>
+                        <p class="mb-1"><strong>Date Target:</strong> <span id="summaryDate"></span></p>
+                        <p class="mb-0"><strong>Time Segment:</strong> <span id="summaryTime"></span></p>
+                    </div>
+                </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-sm btn-outline-bistro" data-bs-dismiss="modal">Dismiss Logs</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 text-white-50 small mt-5" style="background-color: var(--bistro-dark);">
+         <p class="mb-0">&copy; 2026 Bistro Earthy.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
